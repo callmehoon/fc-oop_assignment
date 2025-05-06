@@ -6,4 +6,4 @@
 ### [확인사항]
 - 플레이어 명수 설정시 **정수**만 입력해야 합니다.
 - 작성 버전: **JDK21**
-- 클래스 다이어그램: https://drive.google.com/file/d/1Z-QR_Zu_EDPNdoLTGTPO5UvxDD4Dqs5E/view?usp=sharing
+- 클래스 다이어그램: 링크(https://drive.google.com/file/d/1Z-QR_Zu_EDPNdoLTGTPO5UvxDD4Dqs5E/view?usp=sharing)
