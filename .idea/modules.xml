@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/KDT_BE12_Java-OOP_Assignment.iml" filepath="$PROJECT_DIR$/KDT_BE12_Java-OOP_Assignment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/fc-oop_assignment.iml" filepath="$PROJECT_DIR$/fc-oop_assignment.iml" />
     </modules>
   </component>
 </project>
